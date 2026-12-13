@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="./docs/portfolio-banner.svg" alt="Prasoon Tiwari Developer Portfolio" width="100%" />
+  <a href="https://prasoon-portfolio-drab.vercel.app">
+    <img src="./docs/portfolio-preview.jpg" alt="Prasoon Tiwari — Live Developer Portfolio" width="100%" />
+  </a>
 </div>
 
 <p align="center">
