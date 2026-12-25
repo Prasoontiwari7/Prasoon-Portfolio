@@ -3,7 +3,7 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 import LazyVideo from '../components/LazyVideo';
 
 type PolaroidItem = {
-  video?: string;
+  video: string;
   title: string;
   caption: string;
 };
