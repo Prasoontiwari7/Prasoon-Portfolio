@@ -6,13 +6,10 @@ type PolaroidItem = {
   video?: string;
   title: string;
   caption: string;
-  type?: string;
-  animationType?: string;
 };
 
 const polaroids: PolaroidItem[] = [
   { video: '/videos/skipperx-internship.mp4', title: 'SkipperX', caption: 'Brand & Campaign Partner' },
-  { video: '/videos/leetcode-internship.mp4', title: '200+', caption: 'LeetCode Problems Solved' },
   { video: '/videos/shyara-internship.mp4', title: 'Data Scientist', caption: 'Shyara Tech Solutions' },
   { video: '/videos/deloitte-dashboard.mp4', title: 'Deloitte', caption: 'Data Analytics Experience' },
   { video: '/videos/rendering-software.mp4', title: 'Video Rendering Software', caption: 'FFmpeg-based rendering workflow' },
@@ -54,30 +51,12 @@ function PolaroidCard({ item, isMobile, index }: { item: PolaroidItem; isMobile:
       }}
     >
       <div className="w-full h-[100px] overflow-hidden pointer-events-none relative">
-        {item.type === 'animated' ? (
-          <div
-            className="w-full h-full flex items-center justify-center text-center relative"
-            style={{
-              background: item.animationType === 'leetcode'
-                ? 'linear-gradient(135deg, #FFB800 0%, #FF6B35 100%)'
-                : item.animationType === 'deloitte'
-                ? 'linear-gradient(135deg, #0066B2 0%, #00A4EF 100%)'
-                : 'linear-gradient(135deg, #667EEA 0%, #764BA2 100%)',
-              animation: 'pulse-gradient 3s ease-in-out infinite',
-            }}
-          >
-            <div className="text-white font-bold text-2xl drop-shadow-lg">
-              {item.animationType === 'leetcode' ? '💻' : item.animationType === 'deloitte' ? '📊' : '🚀'}
-            </div>
-          </div>
-        ) : (
-          <LazyVideo
-            src={item.video || ''}
-            className="w-full h-full"
-            autoPlayWhenVisible={false}
-            rootMargin="100px 0px"
-          />
-        )}
+        <LazyVideo
+          src={item.video}
+          className="w-full h-full"
+          autoPlayWhenVisible={false}
+          rootMargin="100px 0px"
+        />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] to-transparent opacity-50" />
       </div>
       <div className="p-3 pt-2 pointer-events-none">
@@ -215,7 +194,7 @@ export default function Hero() {
           transition={{ duration: 1, delay: 1.2, ease: [0.16, 1, 0.3, 1] }}
         >
           <h2 className="text-[#D4F87A] text-sm md:text-base uppercase tracking-[0.2em] mb-4 font-medium" style={{ fontFamily: 'var(--font-body)' }}>
-            Software Engineer | Data Scientist | AI Builder
+            Computer Science Student | Software Developer | NLP & Machine Learning | AWS
           </h2>
           <p className="text-white/70 text-sm md:text-lg leading-relaxed" style={{ fontFamily: 'var(--font-body)' }}>
             Building intelligent systems, scalable applications, and AI-powered experiences through software engineering, data science, and modern development workflows.

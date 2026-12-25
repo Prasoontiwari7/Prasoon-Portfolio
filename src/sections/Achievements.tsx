@@ -2,10 +2,10 @@ import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 
 const stats = [
-  { value: '200+', label: 'LeetCode Problems' },
+  { value: '8.5/10', label: 'JUET CGPA' },
   { value: '6', suffix: ' Months', label: 'Industry Experience' },
-  { value: '3+', label: 'Internships' },
-  { value: 'Multiple', label: 'Leadership Roles' },
+  { value: '2', label: 'Production Applications' },
+  { value: '2', label: 'Leadership Roles' },
 ];
 
 function StatCard({ stat, index }: { stat: typeof stats[0], index: number }) {

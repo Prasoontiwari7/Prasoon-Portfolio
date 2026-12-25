@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Code2, Github, Linkedin, Mail, Phone } from 'lucide-react';
+import { Github, Linkedin, Mail, Phone } from 'lucide-react';
 import {
   CONTACT_EMAIL,
   CONTACT_LOCATION,
@@ -84,7 +84,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                     PRASOON TIWARI
                   </h1>
                   <p className="text-[#D4F87A] text-sm tracking-widest uppercase" style={{ fontFamily: 'var(--font-body)' }}>
-                    Software Engineer | Data Scientist | AI Builder
+                    Computer Science Student | Software Developer | NLP & Machine Learning | AWS
                   </p>
                 </div>
               </div>
@@ -116,11 +116,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                     GitHub
                   </a>
                   <span>|</span>
-                  <a href={PROFILE_LINKS.leetcode} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:text-[#D4F87A] transition-colors">
-                    <Code2 className="h-3.5 w-3.5" />
-                    LeetCode
-                  </a>
-                </div>
+                  </div>
 
                 <hr className="border-white/10" />
 
@@ -128,7 +124,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                 <section>
                   <h2 className="text-xl text-[#FAFAFA] tracking-widest uppercase mb-4 font-semibold">Professional Summary</h2>
                   <p>
-                    Computer Science undergraduate with hands-on experience in Data Science, Software Development, and AI-assisted engineering. Worked as a Data Scientist at Shyara Tech Solutions Pvt. Ltd. and completed internships in Data Analytics, Marketing, and Web Development. Skilled in building responsive web applications, Android applications, and data-driven solutions. Strong problem-solving abilities demonstrated through 200+ LeetCode problems solved and active involvement in technical projects, leadership roles, and innovation-driven initiatives.
+                    Third-year Computer Science Engineering student at Jaypee University of Engineering and Technology with a CGPA of 8.5/10. Focused on natural language processing, machine learning, full-stack development, and AWS serverless applications. Built a fine-tuned multilingual transformer classifier and contributed to two production applications during a Data Scientist internship.
                   </p>
                 </section>
 
@@ -140,15 +136,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                   <div className="space-y-6">
                     <div>
                       <h3 className="text-lg text-[#D4F87A] font-medium">B.Tech - Computer Science Engineering</h3>
-                      <p className="text-white/60">Jaypee University of Engineering and Technology (JUET) | Expected Graduation: 2027</p>
-                    </div>
-                    <div>
-                      <h3 className="text-lg text-[#FAFAFA] font-medium">Class XII (CBSE)</h3>
-                      <p className="text-white/60">The Aryans School, Jhansi</p>
-                    </div>
-                    <div>
-                      <h3 className="text-lg text-[#FAFAFA] font-medium">Class X (ICSE)</h3>
-                      <p className="text-white/60">Rani Laxmi Bai Public School, Jhansi</p>
+                      <p className="text-white/60">Jaypee University of Engineering and Technology | 2024-2028 (expected) | Currently in 3rd year | CGPA: 8.5/10</p>
                     </div>
                   </div>
                 </section>
@@ -161,45 +149,12 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                   <div className="space-y-8">
                     <div>
                       <div className="flex flex-col md:flex-row md:justify-between md:items-baseline mb-2">
-                        <h3 className="text-lg text-[#D4F87A] font-medium">Data Scientist Intern (6 Months - Most Impactful)</h3>
-                        <span className="text-white/50 text-sm">Shyara Tech Solutions Pvt. Ltd.</span>
+                        <h3 className="text-lg text-[#D4F87A] font-medium">Data Scientist Intern</h3>
+                        <span className="text-white/50 text-sm">Shyara Tech Solutions Pvt. Ltd. | Jan 2026 - Jun 2026</span>
                       </div>
                       <ul className="list-disc pl-5 space-y-2 text-white/80">
-                        <li>Spearheaded comprehensive data analysis and preprocessing workflows for multiple business datasets.</li>
-                        <li>Built predictive models and AI-driven automation tools to drive data-backed decision-making.</li>
-                        <li>Engineered ETL pipelines and data visualizations using Python, SQL, and advanced analytics.</li>
-                        <li>Collaborated with cross-functional teams to implement machine learning solutions for business optimization.</li>
-                        <li>Significantly contributed to workflow automation, reducing manual processes and improving efficiency by 40%.</li>
-                        <li>Mentored junior team members and developed best practices for data handling and model evaluation.</li>
-                      </ul>
-                    </div>
-
-                    <div>
-                      <div className="flex flex-col md:flex-row md:justify-between md:items-baseline mb-2">
-                        <h3 className="text-lg text-[#FAFAFA] font-medium">Marketing Intern</h3>
-                        <span className="text-white/50 text-sm">SkipperX (1 Month)</span>
-                      </div>
-                      <ul className="list-disc pl-5 space-y-1 text-white/80">
-                        <li>Conducted market research and competitor analysis.</li>
-                        <li>Assisted in campaign planning and customer engagement initiatives.</li>
-                        <li>Supported business growth through data-backed marketing insights.</li>
-                      </ul>
-                    </div>
-
-                    <div>
-                      <h3 className="text-lg text-[#FAFAFA] font-medium mb-2">Deloitte Australia Data Analytics Job Simulation - Forage</h3>
-                      <ul className="list-disc pl-5 space-y-1 text-white/80">
-                        <li>Completed a Deloitte job simulation involving data analysis and forensic technology.</li>
-                        <li>Created a data dashboard using Tableau.</li>
-                        <li>Used Excel to classify data and draw business conclusions.</li>
-                      </ul>
-                    </div>
-
-                    <div>
-                      <h3 className="text-lg text-[#FAFAFA] font-medium mb-2">Web Development Virtual Internship</h3>
-                      <ul className="list-disc pl-5 space-y-1 text-white/80">
-                        <li>Built responsive user interfaces using modern web technologies.</li>
-                        <li>Applied frontend development best practices to improve usability and performance.</li>
+                        <li>Delivered two production applications end-to-end: an AI-powered financial dashboard and a video-rendering platform, owning backend logic, APIs, and UI/UX design.</li>
+                        <li>Cleaned and preprocessed data with Python, SQL, Pandas, and NumPy; built machine-learning features and created dashboards for business decisions.</li>
                       </ul>
                     </div>
                   </div>
@@ -212,28 +167,24 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                   <h2 className="text-xl text-[#FAFAFA] tracking-widest uppercase mb-6 font-semibold">Technical Skills</h2>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div>
-                      <h3 className="text-[#D4F87A] mb-1">Programming Languages</h3>
-                      <p>Python, C++, C, Kotlin, Java (Basic)</p>
+                      <h3 className="text-[#D4F87A] mb-1">Languages</h3>
+                      <p>Python, Java, JavaScript, TypeScript, C, C++, SQL, Kotlin</p>
                     </div>
                     <div>
-                      <h3 className="text-[#D4F87A] mb-1">Web Development</h3>
-                      <p>HTML5, CSS3, React.js, Responsive Web Design</p>
+                      <h3 className="text-[#D4F87A] mb-1">AWS and Cloud</h3>
+                      <p>AWS Lambda, API Gateway, DynamoDB, Cognito, Step Functions, Amplify, SAM, CloudFormation, S3</p>
                     </div>
                     <div>
-                      <h3 className="text-[#D4F87A] mb-1">Data Science</h3>
-                      <p>Data Analysis, Data Cleaning, EDA, Data Visualization</p>
+                      <h3 className="text-[#D4F87A] mb-1">AI, ML and NLP</h3>
+                      <p>Natural Language Processing, machine learning, BERT, MuRIL, text classification, PyTorch, Hugging Face Transformers, Pandas, NumPy</p>
                     </div>
                     <div>
-                      <h3 className="text-[#D4F87A] mb-1">AI & Modern Development</h3>
-                      <p>Prompt Engineering, AI-Assisted Development, Claude, Cursor, Kimi</p>
+                      <h3 className="text-[#D4F87A] mb-1">Backend and Web</h3>
+                      <p>FastAPI, Node.js, Express.js, React.js, Vite, REST APIs, JWT, MongoDB, Firebase, Socket.IO, HTML5, CSS3, Tailwind CSS</p>
                     </div>
                     <div>
                       <h3 className="text-[#D4F87A] mb-1">Tools</h3>
-                      <p>GitHub, Android Studio, Visual Studio Code, Supabase</p>
-                    </div>
-                    <div>
-                      <h3 className="text-[#D4F87A] mb-1">Core Concepts</h3>
-                      <p>Data Structures & Algorithms, Object-Oriented Programming, Problem Solving</p>
+                      <p>Twilio WhatsApp API, Git, GitHub, Postman, ngrok, FFmpeg, VS Code, Android Studio</p>
                     </div>
                   </div>
                 </section>
@@ -243,36 +194,33 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                 {/* Projects */}
                 <section>
                   <h2 className="text-xl text-[#FAFAFA] tracking-widest uppercase mb-6 font-semibold">Projects</h2>
-                  <div className="space-y-6">
+                  <div className="space-y-8">
                     <div>
-                      <h3 className="text-lg text-[#FAFAFA] font-medium">Financial Dashboard | AI-Powered Personal Finance Platform</h3>
-                      <p className="text-[#D4F87A] text-sm mb-2">Tech Stack: React, Node.js, Python, Tailwind, WhatsApp API</p>
+                      <h3 className="text-lg text-[#FAFAFA] font-medium">FinTrack | AI Expense Tracker with MuRIL NLP and WhatsApp Automation</h3>
+                      <p className="text-[#D4F87A] text-sm mb-2">Python, PyTorch, Hugging Face, FastAPI, Node.js, MongoDB, Twilio</p>
                       <ul className="list-disc pl-5 space-y-1 text-white/80">
-                        <li>Built an end-to-end financial dashboard for personal expense monitoring and tracking.</li>
-                        <li>Integrated WhatsApp-based interactions for real-time expense updates and intelligent reminders.</li>
-                        <li>Implemented AI classification models to categorize transactions and surface actionable financial insights.</li>
-                        <li>Designed a polished full-stack experience with real-time analytics and mobile-responsive UI.</li>
+                        <li>Built a WhatsApp and SMS expense tracker that logs income and expenses from Hinglish messages with a fine-tuned MuRIL model for transaction type and 15 expense categories.</li>
+                        <li>Combined rule-based keyword matching, transformer classification, and regex extraction in an API-key protected FastAPI service connected to a Node.js/Express backend and Twilio webhook.</li>
                       </ul>
+                      <div className="flex flex-wrap gap-4 text-sm">
+                        <a href="https://github.com/Prasoontiwari7/fintrack" target="_blank" rel="noopener noreferrer" className="text-[#D4F87A] hover:text-white transition-colors">Source</a>
+                        <a href="https://minor1-pearl.vercel.app" target="_blank" rel="noopener noreferrer" className="text-[#D4F87A] hover:text-white transition-colors">Live demo</a>
+                      </div>
                     </div>
                     <div>
-                      <h3 className="text-lg text-[#FAFAFA] font-medium">Video Rendering Engine | FFmpeg-Based Media Processing</h3>
-                      <p className="text-[#D4F87A] text-sm mb-2">Tech Stack: FFmpeg, Python, React, FastAPI</p>
-                      <ul className="list-disc pl-5 space-y-1 text-white/80">
-                        <li>Engineered a high-performance video processing platform built on FFmpeg for rendering and transcoding.</li>
-                        <li>Implemented scalable backend pipelines for handling large video assets and batch processing workflows.</li>
-                        <li>Designed an intuitive dashboard for job submission, progress tracking, and media management.</li>
-                        <li>Focused on reliability, performance optimization, and seamless developer experience.</li>
-                      </ul>
+                      <h3 className="text-lg text-[#FAFAFA] font-medium">exam.com | Online Examination and Proctoring Platform</h3>
+                      <p className="text-[#D4F87A] text-sm mb-2">React, TypeScript, Node.js, MongoDB, Firebase, Socket.IO</p>
+                      <p className="text-white/80">Built a full-stack examination platform with server-side grading, CSV/PDF exports, real-time proctoring through Socket.IO and WebRTC, and token-based authentication.</p>
+                      <a href="https://proc-torly-4yl.vercel.app" target="_blank" rel="noopener noreferrer" className="text-[#D4F87A] hover:text-white transition-colors">Live demo</a>
                     </div>
                     <div>
-                      <h3 className="text-lg text-[#FAFAFA] font-medium">GoSecure | Smart Tourist Safety Monitoring System</h3>
-                      <p className="text-[#D4F87A] text-sm mb-2">Tech Stack: React.js, Node.js, AWS, GIS, Location APIs</p>
+                      <h3 className="text-lg text-[#FAFAFA] font-medium">AnnSetu | Serverless Food Rescue Platform</h3>
+                      <p className="text-[#D4F87A] text-sm mb-2">React, Vite, AWS Lambda, API Gateway, DynamoDB, Cognito, Step Functions, Amplify, SAM</p>
                       <ul className="list-disc pl-5 space-y-1 text-white/80">
-                        <li>Developed a comprehensive safety platform for tourists traveling to unfamiliar destinations.</li>
-                        <li>Implemented real-time location monitoring and emergency notification systems with SOS capabilities.</li>
-                        <li>Built a mobile-friendly dashboard with route awareness, safety alerts, and incident tracking.</li>
-                        <li>Focused on responsive design, accessibility, and real-time traveler safety features.</li>
+                        <li>Connected food donors, NGOs, and volunteers with donation posting, claiming, delivery, and status tracking.</li>
+                        <li>Built AWS serverless APIs and a Step Functions donation lifecycle with urgency scoring, Cognito sign-in, and JWT-protected routes.</li>
                       </ul>
+                      <a href="https://annsetu.amplify.app" target="_blank" rel="noopener noreferrer" className="text-[#D4F87A] hover:text-white transition-colors">Live demo</a>
                     </div>
                   </div>
                 </section>
@@ -283,10 +231,10 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                 <section>
                   <h2 className="text-xl text-[#FAFAFA] tracking-widest uppercase mb-4 font-semibold">Achievements</h2>
                   <ul className="list-disc pl-5 space-y-2 text-white/80">
-                    <li>Solved 200+ Data Structures and Algorithms problems on LeetCode.</li>
-                    <li>Completed multiple industry-oriented internships in Data Science, Analytics, Marketing, and Web Development.</li>
+                    <li>Maintained a CGPA of 8.5/10 in Computer Science Engineering at JUET.</li>
+                    <li>Delivered two production applications during a six-month Data Scientist internship.</li>
                     <li>Coordinated major university events and technical initiatives.</li>
-                    <li>Strong communication, teamwork, and leadership skills.</li>
+                    <li>Built projects across AI, full-stack development, and AWS serverless systems.</li>
                   </ul>
                 </section>
 
@@ -296,10 +244,10 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                 <section>
                   <h2 className="text-xl text-[#FAFAFA] tracking-widest uppercase mb-4 font-semibold">Certifications</h2>
                   <ul className="list-disc pl-5 space-y-2 text-white/80">
-                    <li>Python for Data Science - NPTEL</li>
-                    <li>HTML5 & CSS3 - Infosys Springboard</li>
-                    <li>C/C++ Programming - Infosys Springboard</li>
-                    <li>Deloitte Australia Data Analytics Job Simulation Certificate - Forage</li>
+                    <li>Python for Data Science | NPTEL</li>
+                    <li>HTML5 and CSS3 | Infosys Springboard</li>
+                    <li>C/C++ Programming | Infosys Springboard</li>
+                    <li>Data Analytics Job Simulation | Deloitte, Forage</li>
                   </ul>
                 </section>
 
@@ -308,29 +256,11 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                 {/* Leadership */}
                 <section className="pb-8">
                   <h2 className="text-xl text-[#FAFAFA] tracking-widest uppercase mb-6 font-semibold">Leadership & Positions of Responsibility</h2>
-                  <div className="space-y-6">
-                    <div>
-                      <h3 className="text-lg text-[#FAFAFA] font-medium mb-2">Entrepreneurship Development Cell (EDC) - Coordinator</h3>
-                      <ul className="list-disc pl-5 space-y-1 text-white/80">
-                        <li>Organized and managed club activities and entrepreneurship-focused events.</li>
-                        <li>Led coordination efforts to improve member participation and engagement.</li>
-                      </ul>
-                    </div>
-                    <div>
-                      <h3 className="text-lg text-[#FAFAFA] font-medium mb-2">VERTEX 2025 x JUET - Management Coordinator</h3>
-                      <ul className="list-disc pl-5 space-y-1 text-white/80">
-                        <li>Managed event logistics, planning, and team operations.</li>
-                        <li>Coordinated successful execution of university-level technical events.</li>
-                      </ul>
-                    </div>
-                    <div>
-                      <h3 className="text-lg text-[#FAFAFA] font-medium mb-2">Volunteer Experience</h3>
-                      <ul className="list-disc pl-5 space-y-1 text-white/80">
-                        <li>Tachyon Techfest Volunteer</li>
-                        <li>GeeksforGeeks Volunteer</li>
-                        <li>E-Summit Event Management Team</li>
-                      </ul>
-                    </div>
+                  <div className="space-y-4">
+                    <ul className="list-disc pl-5 space-y-2 text-white/80">
+                      <li>Coordinator, VERTEX 2025 x JUET and Entrepreneurship Development Cell.</li>
+                      <li>Volunteer, Tachyon Techfest and GeeksforGeeks.</li>
+                    </ul>
                   </div>
                 </section>
 

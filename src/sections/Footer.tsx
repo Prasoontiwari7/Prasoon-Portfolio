@@ -1,5 +1,5 @@
-import { Code2, Github, Linkedin } from 'lucide-react';
-import { PROFILE_LINKS } from '../lib/profile';
+import { FileText, Github, Linkedin } from 'lucide-react';
+import { openCoverLetterModal, PROFILE_LINKS } from '../lib/profile';
 
 function GlobeIcon() {
   return (
@@ -82,15 +82,14 @@ export default function Footer() {
           >
             <Github className="h-[18px] w-[18px]" />
           </a>
-          <a
-            href={PROFILE_LINKS.leetcode}
-            target="_blank"
-            rel="noopener noreferrer"
+          <button
+            type="button"
+            onClick={openCoverLetterModal}
             className="text-white/40 hover:text-[#D4F87A] transition-colors duration-200"
-            aria-label="LeetCode"
+            aria-label="Cover Letter"
           >
-            <Code2 className="h-[18px] w-[18px]" />
-          </a>
+            <FileText className="h-[18px] w-[18px]" />
+          </button>
         </div>
       </div>
     </footer>

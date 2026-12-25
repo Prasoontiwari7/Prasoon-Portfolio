@@ -2,9 +2,9 @@ import { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { motion, useInView } from 'framer-motion';
-import { Code2, Github, Linkedin } from 'lucide-react';
+import { FileText, Github, Linkedin } from 'lucide-react';
 import ResumeModal from './ResumeModal';
-import { PROFILE_LINKS, RESUME_MODAL_EVENT } from '../lib/profile';
+import { openCoverLetterModal, PROFILE_LINKS, RESUME_MODAL_EVENT } from '../lib/profile';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -319,16 +319,16 @@ export default function About() {
               <Github className="h-4 w-4" />
               GitHub
             </a>
-            <a
-              href={PROFILE_LINKS.leetcode}
-              target="_blank"
-              rel="noopener noreferrer"
+            <button
+              type="button"
+              onClick={openCoverLetterModal}
               className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-5 py-3 text-xs font-medium uppercase tracking-widest text-[#FAFAFA] transition-all duration-300 hover:border-[#D4F87A]/50 hover:bg-white/10 hover:text-[#D4F87A]"
               style={{ fontFamily: 'var(--font-body)' }}
+              aria-label="Open cover letter"
             >
-              <Code2 className="h-4 w-4" />
-              LeetCode
-            </a>
+              <FileText className="h-4 w-4" />
+              Cover Letter
+            </button>
           </div>
         </div>
 
