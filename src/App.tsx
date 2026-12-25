@@ -10,6 +10,7 @@ import TechnicalExpertise from './sections/TechnicalExpertise';
 import Achievements from './sections/Achievements';
 import Contact from './sections/Contact';
 import Footer from './sections/Footer';
+import CoverLetterModal from './sections/CoverLetterModal';
 
 export default function App() {
   useLenis();
@@ -75,6 +76,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <CoverLetterModal />
     </>
   );
 }
