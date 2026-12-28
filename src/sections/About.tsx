@@ -19,7 +19,7 @@ const timelineData = [
   },
   {
     days: '2025',
-    city: 'SkipperX Marketing Internship',
+    city: 'SkipperX Internship - 2 Months',
     photos: [
       { src: '/images/skipperx-offer-letter.png', alt: 'SkipperX Offer Letter' },
       { src: '/images/skipperx-team.png', alt: 'SkipperX Team' },
