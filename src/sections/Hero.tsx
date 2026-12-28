@@ -125,7 +125,7 @@ export default function Hero() {
   return (
     <section
       ref={sectionRef}
-      className="hero-section relative w-full h-[100svh] min-h-[620px] overflow-hidden bg-[#0A0A0A]"
+      className="hero-section relative w-full h-[100svh] min-h-[100svh] overflow-hidden bg-[#0A0A0A]"
       id="hero"
     >
       {/* ═══════════════════════════════════════════════════════════════
@@ -356,8 +356,11 @@ export default function Hero() {
           LAYER 5: Polaroid Card Strip (Scroll + Hover states)
           ═══════════════════════════════════════════════════════════════ */}
       <motion.div
-        className="absolute z-[11] bottom-[6vh] left-[clamp(20px,4vw,60px)] right-[clamp(20px,4vw,60px)] flex gap-4 overflow-x-auto pb-4 pr-2 lg:overflow-visible polaroid-strip"
-        style={{ x: polaroidsX, willChange: 'transform' }}
+        className="experience-drawer absolute z-[11] bottom-[6vh] left-[clamp(20px,4vw,60px)] right-[clamp(20px,4vw,60px)] flex gap-4 overflow-x-auto pb-4 pr-2 lg:overflow-visible polaroid-strip"
+        style={{
+          x: isMobile ? 0 : polaroidsX,
+          willChange: isMobile ? 'auto' : 'transform',
+        }}
       >
         {polaroids.map((item, i) => (
           <PolaroidCard key={i} item={item} isMobile={isMobile} index={i} />

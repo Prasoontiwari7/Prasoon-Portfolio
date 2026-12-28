@@ -1,37 +1,45 @@
-import { useRef, useState } from 'react';
+import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 import LazyVideo from '../components/LazyVideo';
 
 const projects = [
   {
-    title: 'Financial Dashboard',
+    title: 'FinTrack',
     subtitle: 'AI-powered personal finance dashboard with WhatsApp integration, automated expense tracking, and smart financial insights',
     stack: 'React • Node.js • Python • Tailwind',
     focus: 'AI classification • Expense intelligence • Full-stack finance platform',
     image: '/images/hero-mountains.jpg',
     video: '/videos/financial-dashboard.mp4',
-    details: [
-      'Built an end-to-end financial dashboard for personal expense monitoring.',
-      'Integrated WhatsApp-based interactions for quick expense updates and reminders.',
-      'Used AI to classify transactions and surface meaningful financial insights.',
-      'Designed as a polished full-stack experience with real-time tracking and analytics.',
-    ],
-    links: { github: '#', demo: '#', caseStudy: '#' },
+    previewUrl: 'https://minor1-pearl.vercel.app/',
+    previewLabel: 'Open live preview',
   },
   {
-    title: 'Video Rendering Engine',
+    title: 'Twiggy',
+    subtitle: 'Explore the deployed Twiggy web experience.',
+    stack: 'Web • Responsive UI',
+    focus: 'Live deployed experience',
+    image: '/images/hero-mountains.jpg',
+    previewUrl: 'https://twiggy-nu.vercel.app/',
+    previewLabel: 'Open live preview',
+  },
+  {
+    title: 'AnnSetu',
+    subtitle: 'Serverless food rescue platform connecting surplus food with people and organizations that need it.',
+    stack: 'React • AWS • Serverless',
+    focus: 'Food rescue • Serverless workflows • Community impact',
+    image: '/images/hero-mountains.jpg',
+    previewUrl: 'https://annsetu.amplify.app/',
+    previewLabel: 'Open live preview',
+  },
+  {
+    title: 'Video Renderer',
     subtitle: 'A high-performance video processing platform built with FFmpeg for rendering, transcoding, and media workflows',
     stack: 'FFmpeg • Python • React • FastAPI',
     focus: 'Video rendering • Media processing • Scalable backend pipelines',
     image: '/images/hero-mountains.jpg',
     video: '/videos/rendering-software.mp4',
-    details: [
-      'Built a custom video rendering workflow around FFmpeg for media transformation.',
-      'Handled rendering, transcoding, and automation for large video assets.',
-      'Designed a polished interface for uploading, processing, and tracking video jobs.',
-      'Focused on reliable pipelines and a smooth developer experience.',
-    ],
-    links: { github: 'https://github.com/Prasoontiwari7', demo: '', caseStudy: '' },
+    previewUrl: 'https://shyaratemplate-code.vercel.app/',
+    previewLabel: 'Open live preview',
   },
   {
     title: 'GoSecure',
@@ -40,20 +48,18 @@ const projects = [
     focus: 'Real-time travel safety • Location monitoring • SOS alerts',
     image: '/images/hero-mountains.jpg',
     video: '/videos/gosecure-preview.mp4',
-    details: [
-      'Built a safety platform for tourists visiting unfamiliar locations.',
-      'Implemented live location monitoring and emergency notification workflows.',
-      'Designed a mobile-friendly dashboard for route awareness and alerts.',
-      'Focused on real-time traveler safety and responsive UI for on-the-go use.',
-    ],
-    links: { github: 'https://github.com/Prasoontiwari7', demo: 'https://gosecure7.netlify.app/contact', caseStudy: '' },
+    previewUrl: 'https://github.com/Prasoontiwari7/GoSecure',
+    previewLabel: 'View repository',
   },
 ];
 
 function ProjectCard({ project, index }: { project: typeof projects[0], index: number }) {
   const ref = useRef<HTMLDivElement>(null);
   const isInView = useInView(ref, { amount: 0.2, once: true });
-  const [expanded, setExpanded] = useState(false);
+
+  const openPreview = () => {
+    window.open(project.previewUrl, '_blank', 'noopener,noreferrer');
+  };
 
   return (
     <motion.div
@@ -66,7 +72,16 @@ function ProjectCard({ project, index }: { project: typeof projects[0], index: n
       initial={{ opacity: 0, y: 50 }}
       animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
       transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: index * 0.1 }}
-      onClick={() => setExpanded(!expanded)}
+      onClick={openPreview}
+      onKeyDown={(event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          openPreview();
+        }
+      }}
+      role="link"
+      tabIndex={0}
+      aria-label={`${project.previewLabel}: ${project.title}`}
       onMouseEnter={(e) => {
         const video = e.currentTarget.querySelector('video');
         if (video) (video as HTMLVideoElement).play().catch(() => {});
@@ -114,32 +129,9 @@ function ProjectCard({ project, index }: { project: typeof projects[0], index: n
             Focus: {project.focus}
           </p>
 
-          {expanded && project.details && (
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              className="mb-6 rounded-xl border border-white/10 bg-black/50 p-4 backdrop-blur-md"
-            >
-              <p className="text-[#FAFAFA] text-sm uppercase tracking-[0.2em] mb-3" style={{ fontFamily: 'var(--font-body)' }}>
-                Project Highlights
-              </p>
-              <ul className="space-y-2 text-sm text-white/80">
-                {project.details.map((detail) => (
-                  <li key={detail} className="flex gap-2">
-                    <span className="text-[#D4F87A]">•</span>
-                    <span>{detail}</span>
-                  </li>
-                ))}
-              </ul>
-            </motion.div>
-          )}
-
-          {/* Links */}
-          <div className="flex gap-6 opacity-100 translate-y-0 transition-all duration-500 md:opacity-0 md:translate-y-4 md:group-hover:opacity-100 md:group-hover:translate-y-0">
-            {project.links.github && (
-              <a href={project.links.github} target="_blank" rel="noopener noreferrer" className="text-[#FAFAFA] text-sm tracking-widest uppercase hover:text-[#D4F87A] transition-colors" style={{ fontFamily: 'var(--font-body)' }}>GitHub</a>
-            )}
-          </div>
+          <span className="inline-flex min-h-11 items-center rounded-full border border-[#D4F87A]/40 bg-[#D4F87A]/10 px-5 py-3 text-xs font-medium uppercase tracking-widest text-[#D4F87A]">
+            {project.previewLabel}
+          </span>
         </div>
       </div>
     </motion.div>
