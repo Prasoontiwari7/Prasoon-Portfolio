@@ -9,7 +9,7 @@ const projects = [
     stack: 'React • Node.js • Python • Tailwind',
     focus: 'AI classification • Expense intelligence • Full-stack finance platform',
     image: '/images/hero-mountains.jpg',
-    video: '/videos/financial-dashboard.mp4',
+    video: '/videos/fintrack.mp4',
     previewUrl: 'https://minor1-pearl.vercel.app/',
     previewLabel: 'Open live preview',
   },
@@ -19,6 +19,7 @@ const projects = [
     stack: 'Web • Responsive UI',
     focus: 'Live deployed experience',
     image: '/images/hero-mountains.jpg',
+    video: '/videos/twiggy.mp4',
     previewUrl: 'https://twiggy-nu.vercel.app/',
     previewLabel: 'Open live preview',
   },
@@ -28,6 +29,7 @@ const projects = [
     stack: 'React • AWS • Serverless',
     focus: 'Food rescue • Serverless workflows • Community impact',
     image: '/images/hero-mountains.jpg',
+    video: '/videos/annsetu.mp4',
     previewUrl: 'https://annsetu.amplify.app/',
     previewLabel: 'Open live preview',
   },
@@ -37,7 +39,7 @@ const projects = [
     stack: 'FFmpeg • Python • React • FastAPI',
     focus: 'Video rendering • Media processing • Scalable backend pipelines',
     image: '/images/hero-mountains.jpg',
-    video: '/videos/rendering-software.mp4',
+    video: '/videos/video-render-software.mp4',
     previewUrl: 'https://shyaratemplate-code.vercel.app/',
     previewLabel: 'Open live preview',
   },
@@ -99,7 +101,8 @@ function ProjectCard({ project, index }: { project: typeof projects[0], index: n
             poster={project.image}
             className="w-full h-full"
             style={{ position: 'absolute', inset: 0 }}
-            autoPlayWhenVisible={false}
+            autoPlayWhenVisible
+            playOnMobile
             rootMargin="100px 0px"
           />
         ) : (

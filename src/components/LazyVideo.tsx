@@ -9,6 +9,8 @@ interface LazyVideoProps {
   loop?: boolean;
   playsInline?: boolean;
   autoPlayWhenVisible?: boolean;
+  /** Allow mobile devices to load and play the video instead of showing only a poster */
+  playOnMobile?: boolean;
   /** Root margin for IntersectionObserver — how far before the viewport to start loading */
   rootMargin?: string;
   onReady?: () => void;
@@ -32,6 +34,7 @@ export default function LazyVideo({
   loop = true,
   playsInline = true,
   autoPlayWhenVisible = true,
+  playOnMobile = false,
   rootMargin = '200px 0px',
   onReady,
 }: LazyVideoProps) {
@@ -60,7 +63,7 @@ export default function LazyVideo({
   }, [rootMargin]);
 
   // Mobile: render a poster image (or gradient fallback) — no video at all
-  if (isMobile) {
+  if (isMobile && !playOnMobile) {
     return (
       <div ref={containerRef} className={className} style={style}>
         {poster ? (

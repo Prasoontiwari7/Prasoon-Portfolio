@@ -15,8 +15,16 @@ const polaroids: PolaroidItem[] = [
     title: 'SkipperX Intern',
     caption: '',
   },
-  { video: '/videos/shyara-internship.mp4', title: 'Data Scientist', caption: 'Shyara Tech Solutions' },
-  { video: '/videos/deloitte-dashboard.mp4', title: 'Deloitte', caption: 'Data Analytics Experience' },
+  {
+    image: '/images/shyara-offer-letter.svg',
+    title: 'Data Science Intern',
+    caption: 'Shyara Tech Solutions',
+  },
+  {
+    image: '/images/deloitte-certificate.png',
+    title: 'Deloitte',
+    caption: 'Data Analytics Job Simulation',
+  },
 ];
 
 function PolaroidCard({ item, isMobile, index }: { item: PolaroidItem; isMobile: boolean; index: number }) {
@@ -65,7 +73,7 @@ function PolaroidCard({ item, isMobile, index }: { item: PolaroidItem; isMobile:
         ) : (
           <img
             src={item.image}
-            alt="SkipperX internship offer letter"
+            alt={`${item.title} experience card`}
             className="w-full h-full object-contain bg-[#FAFAFA]"
           />
         )}
