@@ -44,6 +44,9 @@
 
   html {
     scroll-behavior: auto;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
   }
 
   body {
@@ -55,6 +58,32 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     overflow-x: hidden;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  #root {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  img,
+  video {
+    max-width: 100%;
+  }
+
+  button,
+  a,
+  input,
+  textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button,
+  a {
+    touch-action: manipulation;
   }
 
   /* Hide default cursor when custom cursor is active */
@@ -328,6 +357,118 @@
   /* Tighter padding on mobile for sections */
   section {
     scroll-margin-top: 60px;
+  }
+
+  section[id]:not(#hero) {
+    padding-top: 80px !important;
+    padding-bottom: 80px !important;
+  }
+
+  section[id]:not(#hero) h2 {
+    white-space: normal;
+  }
+
+  .hero-title {
+    font-size: clamp(72px, 24vw, 120px) !important;
+  }
+
+  .hero-content {
+    justify-content: flex-start !important;
+    padding-top: max(15vh, 96px) !important;
+  }
+
+  .hero-narrative {
+    margin-top: 16px !important;
+  }
+
+  .hero-actions {
+    left: 20px !important;
+    right: 20px !important;
+    bottom: 214px !important;
+    justify-content: center;
+  }
+
+  .hero-actions button {
+    min-height: 44px;
+    padding: 12px 24px !important;
+    font-size: 12px !important;
+  }
+
+  .hero-reload {
+    display: none !important;
+  }
+
+  .timeline-node {
+    gap: 12px;
+  }
+
+  .timeline-line {
+    left: 4px;
+  }
+
+  .timeline-node > div:first-child {
+    margin-left: 0;
+    transform: none;
+  }
+
+  .timeline-node + .timeline-node {
+    margin-top: 0;
+  }
+
+  .contact-panel {
+    padding: 24px !important;
+  }
+
+  footer nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 20px;
+  }
+
+  footer nav .nav-link {
+    min-height: 44px;
+  }
+
+  .glass-card {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 380px) {
+  .header-wordmark {
+    display: none;
+  }
+
+  .hero-actions {
+    bottom: 202px !important;
+  }
+
+  .hero-narrative h2 {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .hero-narrative p {
+    font-size: 13px;
+    line-height: 1.55;
+  }
+}
+
+@supports (height: 100dvh) {
+  .hero-section {
+    height: 100dvh;
+  }
+}
+
+@supports (padding: max(0px)) {
+  .header-shell {
+    padding-top: max(20px, env(safe-area-inset-top));
+    padding-left: max(20px, env(safe-area-inset-left));
+    padding-right: max(20px, env(safe-area-inset-right));
+  }
+
+  .contact-panel {
+    margin-bottom: env(safe-area-inset-bottom);
   }
 }
 

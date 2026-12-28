@@ -36,12 +36,12 @@ export default function Header() {
         scrolled ? 'bg-[#0A0A0A]/80 backdrop-blur-md' : 'bg-transparent'
       }`}
     >
-      <div className="flex items-center justify-between px-6 lg:px-10 py-5">
+      <div className="header-shell flex items-center justify-between px-4 sm:px-6 lg:px-10 py-5">
         {/* Wordmark */}
         <div className="flex items-center gap-2.5">
           <GlobeIcon />
           <span
-            className="text-[#FAFAFA] text-xs tracking-[0.18em] uppercase"
+            className="header-wordmark text-[#FAFAFA] text-xs tracking-[0.18em] uppercase"
             style={{ fontFamily: 'var(--font-body)' }}
           >
             PRASOON TIWARI
@@ -65,7 +65,7 @@ export default function Header() {
         </nav>
 
         {/* Profile Links */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2 sm:gap-3">
           <a
             href={PROFILE_LINKS.linkedin}
             target="_blank"

@@ -125,7 +125,7 @@ export default function Hero() {
   return (
     <section
       ref={sectionRef}
-      className="relative w-full h-screen overflow-hidden bg-[#0A0A0A]"
+      className="hero-section relative w-full h-[100svh] min-h-[620px] overflow-hidden bg-[#0A0A0A]"
       id="hero"
     >
       {/* ═══════════════════════════════════════════════════════════════
@@ -161,11 +161,11 @@ export default function Hero() {
           Sits exactly behind the masked mountain foreground.
           ═══════════════════════════════════════════════════════════════ */}
       <motion.div
-        className="absolute inset-0 z-[2] flex flex-col justify-center items-center pointer-events-none"
+        className="hero-content absolute inset-0 z-[2] flex flex-col justify-center items-center pointer-events-none"
         style={{
           y: typographyY,
           willChange: 'transform',
-          paddingTop: '18vh',
+          paddingTop: isMobile ? '10vh' : '18vh',
         }}
       >
         <h2 
@@ -175,7 +175,7 @@ export default function Hero() {
           Hi, I'm
         </h2>
         <h1
-          className="flex leading-[0.85] tracking-[0.02em]"
+          className="hero-title flex leading-[0.85] tracking-[0.02em]"
           style={{
             fontFamily: 'var(--font-display)',
             fontSize: 'clamp(100px, 18vw, 350px)',
@@ -202,7 +202,7 @@ export default function Hero() {
 
         {/* Narrative Text underneath PRASOON */}
         <motion.div
-          className="mt-8 text-center px-4 max-w-2xl"
+          className="hero-narrative mt-8 text-center px-4 max-w-2xl"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 1.2, ease: [0.16, 1, 0.3, 1] }}
@@ -281,7 +281,7 @@ export default function Hero() {
 
       {/* Primary & Secondary CTAs */}
       <motion.div
-        className="absolute z-[12] hidden lg:flex gap-4 interactive-element"
+        className="hero-actions absolute z-[12] flex gap-4 interactive-element"
         style={{
           right: '12vw',
           bottom: '22vh',
@@ -324,7 +324,7 @@ export default function Hero() {
         <button
           type="button"
           onClick={reloadWebsite}
-          className="group flex items-center justify-center"
+          className="hero-reload group flex items-center justify-center"
           style={{
             background: 'rgba(255, 255, 255, 0.05)',
             backdropFilter: 'blur(12px)',

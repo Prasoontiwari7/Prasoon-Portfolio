@@ -123,7 +123,7 @@ export default function Contact() {
       {/* Form Panel */}
       <div
         ref={formRef}
-        className="relative z-10 w-full max-w-[480px]"
+        className="contact-panel relative z-10 w-full max-w-[480px]"
         style={{
           background: 'rgba(20,20,20,0.5)',
           backdropFilter: 'blur(24px)',

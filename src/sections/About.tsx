@@ -336,7 +336,7 @@ export default function About() {
         <div className="lg:w-[55%] relative mt-16 lg:mt-0">
           {/* Vertical hairline */}
           <div
-            className="absolute left-[30%] top-0 bottom-0 w-px"
+            className="timeline-line absolute left-[30%] top-0 bottom-0 w-px"
             style={{ backgroundColor: 'rgba(255,255,255,0.1)' }}
           />
 

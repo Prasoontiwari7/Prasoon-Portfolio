@@ -58,9 +58,9 @@ function ProjectCard({ project, index }: { project: typeof projects[0], index: n
   return (
     <motion.div
       ref={ref}
-      className="relative w-full rounded-2xl overflow-hidden group cursor-pointer"
+      className="project-card relative w-full rounded-2xl overflow-hidden group cursor-pointer"
       style={{
-        height: 'clamp(400px, 60vh, 600px)',
+        minHeight: 'clamp(440px, 60vh, 600px)',
         border: '1px solid rgba(255,255,255,0.1)',
       }}
       initial={{ opacity: 0, y: 50 }}
@@ -99,7 +99,7 @@ function ProjectCard({ project, index }: { project: typeof projects[0], index: n
       </div>
 
       {/* Content */}
-      <div className="absolute inset-0 z-10 flex flex-col justify-end p-6 md:p-12">
+      <div className="relative z-10 flex min-h-[clamp(440px,60vh,600px)] flex-col justify-end p-6 md:p-12">
         <div className="max-w-3xl">
           <h4 className="text-[#D4F87A] text-xs tracking-[0.2em] uppercase mb-4" style={{ fontFamily: 'var(--font-body)' }}>
             {project.stack}
@@ -135,7 +135,7 @@ function ProjectCard({ project, index }: { project: typeof projects[0], index: n
           )}
 
           {/* Links */}
-          <div className="flex gap-6 opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+          <div className="flex gap-6 opacity-100 translate-y-0 transition-all duration-500 md:opacity-0 md:translate-y-4 md:group-hover:opacity-100 md:group-hover:translate-y-0">
             {project.links.github && (
               <a href={project.links.github} target="_blank" rel="noopener noreferrer" className="text-[#FAFAFA] text-sm tracking-widest uppercase hover:text-[#D4F87A] transition-colors" style={{ fontFamily: 'var(--font-body)' }}>GitHub</a>
             )}
