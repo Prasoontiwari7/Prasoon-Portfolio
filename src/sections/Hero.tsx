@@ -3,16 +3,20 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 import LazyVideo from '../components/LazyVideo';
 
 type PolaroidItem = {
-  video: string;
+  video?: string;
+  image?: string;
   title: string;
   caption: string;
 };
 
 const polaroids: PolaroidItem[] = [
-  { video: '/videos/skipperx-internship.mp4', title: 'SkipperX', caption: 'Brand & Campaign Partner' },
+  {
+    image: '/images/skipperx-intern-card.png',
+    title: 'SkipperX Intern',
+    caption: '',
+  },
   { video: '/videos/shyara-internship.mp4', title: 'Data Scientist', caption: 'Shyara Tech Solutions' },
   { video: '/videos/deloitte-dashboard.mp4', title: 'Deloitte', caption: 'Data Analytics Experience' },
-  { video: '/videos/rendering-software.mp4', title: 'Video Rendering Software', caption: 'FFmpeg-based rendering workflow' },
 ];
 
 function PolaroidCard({ item, isMobile, index }: { item: PolaroidItem; isMobile: boolean; index: number }) {
@@ -51,24 +55,34 @@ function PolaroidCard({ item, isMobile, index }: { item: PolaroidItem; isMobile:
       }}
     >
       <div className="w-full h-[100px] overflow-hidden pointer-events-none relative">
-        <LazyVideo
-          src={item.video}
-          className="w-full h-full"
-          autoPlayWhenVisible={false}
-          rootMargin="100px 0px"
-        />
+        {item.video ? (
+          <LazyVideo
+            src={item.video}
+            className="w-full h-full"
+            autoPlayWhenVisible={false}
+            rootMargin="100px 0px"
+          />
+        ) : (
+          <img
+            src={item.image}
+            alt="SkipperX internship offer letter"
+            className="w-full h-full object-contain bg-[#FAFAFA]"
+          />
+        )}
         <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] to-transparent opacity-50" />
       </div>
       <div className="p-3 pt-2 pointer-events-none">
         <h3 className="text-[#D4F87A] text-xs font-semibold uppercase tracking-wider mb-1" style={{ fontFamily: 'var(--font-body)' }}>
           {item.title}
         </h3>
-        <p
-          className="text-[11px] text-[#888888] leading-tight"
-          style={{ fontFamily: 'var(--font-body)', letterSpacing: '0.02em' }}
-        >
-          {item.caption}
-        </p>
+        {item.caption && (
+          <p
+            className="text-[11px] text-[#888888] leading-tight"
+            style={{ fontFamily: 'var(--font-body)', letterSpacing: '0.02em' }}
+          >
+            {item.caption}
+          </p>
+        )}
       </div>
     </motion.div>
   );

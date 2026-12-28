@@ -59,7 +59,7 @@ export default function Header() {
           <button onClick={() => scrollToSection('expertise')} className="nav-link">
             Expertise
           </button>
-          <button onClick={() => scrollToSection('contact')} className="nav-link">
+          <button onClick={() => scrollToSection('contact-email')} className="nav-link">
             Contact
           </button>
         </nav>
